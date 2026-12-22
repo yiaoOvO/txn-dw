@@ -35,7 +35,11 @@ CREATE TABLE IF NOT EXISTS txn_dw.dwd_txn_detail (
   status       STRING,
   channel      STRING,
   is_success   TINYINT,
-  is_refund    TINYINT
+  is_refund    TINYINT,
+  merchant_name STRING,
+  merchant_category STRING,
+  merchant_city STRING,
+  user_level STRING
 )
 USING PARQUET
 PARTITIONED BY (dt STRING)
